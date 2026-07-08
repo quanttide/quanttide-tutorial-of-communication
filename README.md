@@ -1,2 +1,9 @@
-# quanttide-tutorial-of-communication
-量潮沟通管理教程
+# 量潮沟通管理教程
+
+## 关于
+
+QtTide 沟通管理相关教程与指南。
+
+## 许可
+
+CC BY 4.0
