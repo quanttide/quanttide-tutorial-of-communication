@@ -12,19 +12,11 @@ project:
   github: https://github.com/quanttide/quanttide-tutorial-of-communication
   toc:
     - file: README.md
-    - title: 入门
-      children:
-        - file: intro/01-why-report-is-not-ask.md
-        - file: intro/02-three-line-sync.md
-        - file: intro/03-what-needs-sync.md
-        - file: intro/04-after-sync.md
-        - file: intro/05-when-things-go-wrong.md
-        - file: intro/cheatsheet.md
 site:
   template: book-theme
   title: 量潮沟通管理教程
   options:
-    logo: ''
+    logo: ""
   nav:
     - title: 报告
       url: https://github.com/quanttide/quanttide-report-of-communication
