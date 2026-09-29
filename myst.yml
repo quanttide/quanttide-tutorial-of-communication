@@ -12,6 +12,11 @@ project:
   github: https://github.com/quanttide/quanttide-tutorial-of-communication
   toc:
     - file: README.md
+    - file: index.md
+      children:
+        - file: channels.md
+        - file: principles.md
+        - file: external-bypass.md
 site:
   template: book-theme
   title: 量潮沟通管理教程
